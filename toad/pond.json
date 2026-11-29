@@ -1,9 +1,14 @@
 {
  "date": "2026-11-28",
  "season": "autumn",
- "time": "night",
+ "time": "day",
  "status": "2 NEW CONTRIBUTIONS. YUM!",
  "species": [
+  {
+   "name": "Iberian bluetail",
+   "latin": "Ischnura graellsii",
+   "count": 1
+  },
   {
    "name": "Pond skater",
    "latin": "Gerris lacustris",
