@@ -1,22 +1,37 @@
 {
- "date": "2026-11-27",
+ "date": "2026-11-28",
  "season": "autumn",
  "time": "night",
- "status": "2 QUIET DAYS IN A ROW",
+ "status": "2 NEW CONTRIBUTIONS. YUM!",
  "species": [
+  {
+   "name": "Pond skater",
+   "latin": "Gerris lacustris",
+   "count": 2
+  },
   {
    "name": "Backswimmer",
    "latin": "Notonecta glauca",
    "count": 2
   },
   {
-   "name": "Water fleas",
-   "latin": "Daphnia magna",
-   "count": 5
+   "name": "Great diving beetle",
+   "latin": "Dytiscus circumflexus",
+   "count": 1
   },
   {
-   "name": "Dragonfly nymph",
-   "latin": "Anax imperator",
+   "name": "Marbled newt",
+   "latin": "Triturus marmoratus",
+   "count": 1
+  },
+  {
+   "name": "Caddisfly larva",
+   "latin": "Limnephilidae",
+   "count": 1
+  },
+  {
+   "name": "Damselfly nymph",
+   "latin": "Ischnura graellsii",
    "count": 1
   }
  ]
