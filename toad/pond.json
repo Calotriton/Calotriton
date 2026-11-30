@@ -1,14 +1,9 @@
 {
  "date": "2026-11-29",
  "season": "autumn",
- "time": "day",
+ "time": "night",
  "status": "NO CONTRIBUTIONS YESTERDAY",
  "species": [
-  {
-   "name": "Iberian bluetail",
-   "latin": "Ischnura graellsii",
-   "count": 1
-  },
   {
    "name": "Backswimmer",
    "latin": "Notonecta glauca",
