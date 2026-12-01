@@ -1,14 +1,9 @@
 {
  "date": "2026-11-30",
  "season": "autumn",
- "time": "day",
+ "time": "night",
  "status": "2 QUIET DAYS IN A ROW",
  "species": [
-  {
-   "name": "Common darter",
-   "latin": "Sympetrum striolatum",
-   "count": 1
-  },
   {
    "name": "Marbled newt",
    "latin": "Triturus marmoratus",
