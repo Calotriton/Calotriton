@@ -1,18 +1,18 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "season": "autumn",
  "time": "night",
- "status": "NO CONTRIBUTIONS YESTERDAY",
+ "status": "2 QUIET DAYS IN A ROW",
  "species": [
   {
-   "name": "Backswimmer",
-   "latin": "Notonecta glauca",
-   "count": 2
+   "name": "Marbled newt",
+   "latin": "Triturus marmoratus",
+   "count": 1
   },
   {
-   "name": "Great diving beetle",
-   "latin": "Dytiscus circumflexus",
-   "count": 1
+   "name": "Water fleas",
+   "latin": "Daphnia magna",
+   "count": 6
   },
   {
    "name": "Iberian ribbed newt",
@@ -23,11 +23,6 @@
    "name": "Caddisfly larva",
    "latin": "Limnephilidae",
    "count": 2
-  },
-  {
-   "name": "Dragonfly nymph",
-   "latin": "Anax imperator",
-   "count": 1
   }
  ]
 }
