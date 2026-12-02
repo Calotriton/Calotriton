@@ -1,8 +1,8 @@
 {
- "date": "2026-11-30",
- "season": "autumn",
+ "date": "2026-12-01",
+ "season": "winter",
  "time": "night",
- "status": "2 QUIET DAYS IN A ROW",
+ "status": "3 NEW CONTRIBUTIONS. YUM!",
  "species": [
   {
    "name": "Marbled newt",
@@ -12,7 +12,7 @@
   {
    "name": "Water fleas",
    "latin": "Daphnia magna",
-   "count": 6
+   "count": 3
   },
   {
    "name": "Iberian ribbed newt",
