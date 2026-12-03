@@ -1,9 +1,14 @@
 {
  "date": "2026-12-02",
  "season": "winter",
- "time": "night",
+ "time": "day",
  "status": "NO CONTRIBUTIONS YESTERDAY",
  "species": [
+  {
+   "name": "Common darter",
+   "latin": "Sympetrum striolatum",
+   "count": 1
+  },
   {
    "name": "Backswimmer",
    "latin": "Notonecta glauca",
