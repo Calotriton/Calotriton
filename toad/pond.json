@@ -1,28 +1,33 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "season": "winter",
  "time": "night",
- "status": "3 NEW CONTRIBUTIONS. YUM!",
+ "status": "NO CONTRIBUTIONS YESTERDAY",
  "species": [
+  {
+   "name": "Backswimmer",
+   "latin": "Notonecta glauca",
+   "count": 1
+  },
   {
    "name": "Marbled newt",
    "latin": "Triturus marmoratus",
    "count": 1
   },
   {
-   "name": "Water fleas",
-   "latin": "Daphnia magna",
-   "count": 3
-  },
-  {
-   "name": "Iberian ribbed newt",
-   "latin": "Pleurodeles waltl",
+   "name": "Damselfly nymph",
+   "latin": "Ischnura graellsii",
    "count": 1
   },
   {
-   "name": "Caddisfly larva",
-   "latin": "Limnephilidae",
-   "count": 2
+   "name": "Dragonfly nymph",
+   "latin": "Anax imperator",
+   "count": 1
+  },
+  {
+   "name": "Great ramshorn snail",
+   "latin": "Planorbarius corneus",
+   "count": 1
   }
  ]
 }
