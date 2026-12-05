@@ -1,27 +1,22 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "season": "winter",
  "time": "night",
- "status": "1 NEW CONTRIBUTION. YUM!",
+ "status": "2 NEW CONTRIBUTIONS. YUM!",
  "species": [
+  {
+   "name": "Marbled newt",
+   "latin": "Triturus marmoratus",
+   "count": 1
+  },
   {
    "name": "Iberian ribbed newt",
    "latin": "Pleurodeles waltl",
    "count": 1
   },
   {
-   "name": "Dragonfly nymph",
-   "latin": "Anax imperator",
-   "count": 1
-  },
-  {
    "name": "Caddisfly larva",
    "latin": "Limnephilidae",
-   "count": 2
-  },
-  {
-   "name": "Damselfly nymph",
-   "latin": "Ischnura graellsii",
    "count": 1
   }
  ]
