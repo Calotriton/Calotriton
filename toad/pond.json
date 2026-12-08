@@ -1,9 +1,14 @@
 {
  "date": "2026-12-07",
  "season": "winter",
- "time": "night",
+ "time": "day",
  "status": "3 QUIET DAYS IN A ROW",
  "species": [
+  {
+   "name": "Common darter",
+   "latin": "Sympetrum striolatum",
+   "count": 1
+  },
   {
    "name": "Backswimmer",
    "latin": "Notonecta glauca",
