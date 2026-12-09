@@ -1,23 +1,23 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "season": "winter",
  "time": "night",
- "status": "3 QUIET DAYS IN A ROW",
+ "status": "4 QUIET DAYS IN A ROW",
  "species": [
   {
-   "name": "Backswimmer",
-   "latin": "Notonecta glauca",
+   "name": "Water fleas",
+   "latin": "Daphnia magna",
+   "count": 5
+  },
+  {
+   "name": "Great diving beetle",
+   "latin": "Dytiscus circumflexus",
    "count": 1
   },
   {
-   "name": "Marbled newt",
-   "latin": "Triturus marmoratus",
-   "count": 1
-  },
-  {
-   "name": "Great ramshorn snail",
-   "latin": "Planorbarius corneus",
-   "count": 1
+   "name": "Caddisfly larva",
+   "latin": "Limnephilidae",
+   "count": 2
   }
  ]
 }
