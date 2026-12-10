@@ -1,23 +1,28 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "season": "winter",
  "time": "night",
- "status": "4 QUIET DAYS IN A ROW",
+ "status": "3 NEW CONTRIBUTIONS. YUM!",
  "species": [
   {
    "name": "Water fleas",
    "latin": "Daphnia magna",
-   "count": 5
+   "count": 4
   },
   {
-   "name": "Great diving beetle",
-   "latin": "Dytiscus circumflexus",
+   "name": "Lesser water boatman",
+   "latin": "Sigara lateralis",
+   "count": 2
+  },
+  {
+   "name": "Marbled newt",
+   "latin": "Triturus marmoratus",
    "count": 1
   },
   {
-   "name": "Caddisfly larva",
-   "latin": "Limnephilidae",
-   "count": 2
+   "name": "Dragonfly nymph",
+   "latin": "Anax imperator",
+   "count": 1
   }
  ]
 }
