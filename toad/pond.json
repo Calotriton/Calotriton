@@ -1,27 +1,22 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "season": "winter",
  "time": "night",
- "status": "3 NEW CONTRIBUTIONS. YUM!",
+ "status": "NO CONTRIBUTIONS YESTERDAY",
  "species": [
   {
-   "name": "Water fleas",
-   "latin": "Daphnia magna",
-   "count": 4
-  },
-  {
-   "name": "Lesser water boatman",
-   "latin": "Sigara lateralis",
-   "count": 2
-  },
-  {
-   "name": "Marbled newt",
-   "latin": "Triturus marmoratus",
+   "name": "Iberian ribbed newt",
+   "latin": "Pleurodeles waltl",
    "count": 1
   },
   {
-   "name": "Dragonfly nymph",
-   "latin": "Anax imperator",
+   "name": "Great ramshorn snail",
+   "latin": "Planorbarius corneus",
+   "count": 1
+  },
+  {
+   "name": "Damselfly nymph",
+   "latin": "Ischnura graellsii",
    "count": 1
   }
  ]
