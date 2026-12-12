@@ -1,9 +1,14 @@
 {
  "date": "2026-12-11",
  "season": "winter",
- "time": "night",
+ "time": "day",
  "status": "2 QUIET DAYS IN A ROW",
  "species": [
+  {
+   "name": "Common darter",
+   "latin": "Sympetrum striolatum",
+   "count": 1
+  },
   {
    "name": "Lesser water boatman",
    "latin": "Sigara lateralis",
