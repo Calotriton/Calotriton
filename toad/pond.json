@@ -1,13 +1,13 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "season": "winter",
  "time": "night",
- "status": "NO CONTRIBUTIONS YESTERDAY",
+ "status": "2 QUIET DAYS IN A ROW",
  "species": [
   {
-   "name": "Iberian ribbed newt",
-   "latin": "Pleurodeles waltl",
-   "count": 1
+   "name": "Lesser water boatman",
+   "latin": "Sigara lateralis",
+   "count": 2
   },
   {
    "name": "Great ramshorn snail",
@@ -15,8 +15,13 @@
    "count": 1
   },
   {
-   "name": "Damselfly nymph",
-   "latin": "Ischnura graellsii",
+   "name": "Caddisfly larva",
+   "latin": "Limnephilidae",
+   "count": 2
+  },
+  {
+   "name": "Dragonfly nymph",
+   "latin": "Anax imperator",
    "count": 1
   }
  ]
