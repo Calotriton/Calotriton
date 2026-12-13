@@ -1,23 +1,13 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "season": "winter",
  "time": "night",
- "status": "2 QUIET DAYS IN A ROW",
+ "status": "3 QUIET DAYS IN A ROW",
  "species": [
   {
-   "name": "Lesser water boatman",
-   "latin": "Sigara lateralis",
-   "count": 2
-  },
-  {
-   "name": "Great ramshorn snail",
-   "latin": "Planorbarius corneus",
+   "name": "Marbled newt",
+   "latin": "Triturus marmoratus",
    "count": 1
-  },
-  {
-   "name": "Caddisfly larva",
-   "latin": "Limnephilidae",
-   "count": 2
   },
   {
    "name": "Dragonfly nymph",
