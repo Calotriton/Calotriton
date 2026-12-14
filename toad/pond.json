@@ -1,17 +1,17 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "season": "winter",
  "time": "night",
- "status": "3 QUIET DAYS IN A ROW",
+ "status": "4 QUIET DAYS IN A ROW",
  "species": [
   {
-   "name": "Marbled newt",
-   "latin": "Triturus marmoratus",
-   "count": 1
+   "name": "Water fleas",
+   "latin": "Daphnia magna",
+   "count": 3
   },
   {
-   "name": "Dragonfly nymph",
-   "latin": "Anax imperator",
+   "name": "Damselfly nymph",
+   "latin": "Ischnura graellsii",
    "count": 1
   }
  ]
