@@ -1,17 +1,42 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "season": "winter",
  "time": "night",
- "status": "4 QUIET DAYS IN A ROW",
+ "status": "5 QUIET DAYS IN A ROW",
  "species": [
+  {
+   "name": "Backswimmer",
+   "latin": "Notonecta glauca",
+   "count": 1
+  },
+  {
+   "name": "Lesser water boatman",
+   "latin": "Sigara lateralis",
+   "count": 2
+  },
+  {
+   "name": "Iberian ribbed newt",
+   "latin": "Pleurodeles waltl",
+   "count": 1
+  },
   {
    "name": "Water fleas",
    "latin": "Daphnia magna",
-   "count": 3
+   "count": 4
   },
   {
    "name": "Damselfly nymph",
    "latin": "Ischnura graellsii",
+   "count": 1
+  },
+  {
+   "name": "Caddisfly larva",
+   "latin": "Limnephilidae",
+   "count": 1
+  },
+  {
+   "name": "Dragonfly nymph",
+   "latin": "Anax imperator",
    "count": 1
   }
  ]
