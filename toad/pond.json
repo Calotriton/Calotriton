@@ -1,22 +1,17 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "season": "winter",
  "time": "night",
- "status": "6 QUIET DAYS IN A ROW",
+ "status": "7 QUIET DAYS IN A ROW",
  "species": [
-  {
-   "name": "Backswimmer",
-   "latin": "Notonecta glauca",
-   "count": 1
-  },
   {
    "name": "Water fleas",
    "latin": "Daphnia magna",
-   "count": 3
+   "count": 5
   },
   {
-   "name": "Damselfly nymph",
-   "latin": "Ischnura graellsii",
+   "name": "Dragonfly nymph",
+   "latin": "Anax imperator",
    "count": 1
   }
  ]
