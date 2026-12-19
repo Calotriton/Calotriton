@@ -1,33 +1,28 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "season": "winter",
  "time": "night",
- "status": "8 QUIET DAYS IN A ROW",
+ "status": "9 QUIET DAYS IN A ROW",
  "species": [
-  {
-   "name": "Water fleas",
-   "latin": "Daphnia magna",
-   "count": 3
-  },
   {
    "name": "Marbled newt",
    "latin": "Triturus marmoratus",
    "count": 1
   },
   {
-   "name": "Dragonfly nymph",
-   "latin": "Anax imperator",
-   "count": 1
+   "name": "Water fleas",
+   "latin": "Daphnia magna",
+   "count": 5
   },
   {
-   "name": "Damselfly nymph",
-   "latin": "Ischnura graellsii",
-   "count": 1
+   "name": "Lesser water boatman",
+   "latin": "Sigara lateralis",
+   "count": 2
   },
   {
    "name": "Caddisfly larva",
    "latin": "Limnephilidae",
-   "count": 1
+   "count": 2
   }
  ]
 }
