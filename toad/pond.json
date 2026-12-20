@@ -1,28 +1,28 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "season": "winter",
  "time": "night",
- "status": "9 QUIET DAYS IN A ROW",
+ "status": "10 QUIET DAYS IN A ROW",
  "species": [
   {
-   "name": "Marbled newt",
-   "latin": "Triturus marmoratus",
+   "name": "Iberian ribbed newt",
+   "latin": "Pleurodeles waltl",
    "count": 1
-  },
-  {
-   "name": "Water fleas",
-   "latin": "Daphnia magna",
-   "count": 5
-  },
-  {
-   "name": "Lesser water boatman",
-   "latin": "Sigara lateralis",
-   "count": 2
   },
   {
    "name": "Caddisfly larva",
    "latin": "Limnephilidae",
-   "count": 2
+   "count": 1
+  },
+  {
+   "name": "Great ramshorn snail",
+   "latin": "Planorbarius corneus",
+   "count": 1
+  },
+  {
+   "name": "Dragonfly nymph",
+   "latin": "Anax imperator",
+   "count": 1
   }
  ]
 }
