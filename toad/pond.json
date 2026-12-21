@@ -1,27 +1,32 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "season": "winter",
  "time": "night",
- "status": "10 QUIET DAYS IN A ROW",
+ "status": "11 QUIET DAYS IN A ROW",
  "species": [
+  {
+   "name": "Backswimmer",
+   "latin": "Notonecta glauca",
+   "count": 1
+  },
   {
    "name": "Iberian ribbed newt",
    "latin": "Pleurodeles waltl",
    "count": 1
   },
   {
-   "name": "Caddisfly larva",
-   "latin": "Limnephilidae",
+   "name": "Great diving beetle",
+   "latin": "Dytiscus circumflexus",
+   "count": 1
+  },
+  {
+   "name": "Damselfly nymph",
+   "latin": "Ischnura graellsii",
    "count": 1
   },
   {
    "name": "Great ramshorn snail",
    "latin": "Planorbarius corneus",
-   "count": 1
-  },
-  {
-   "name": "Dragonfly nymph",
-   "latin": "Anax imperator",
    "count": 1
   }
  ]
