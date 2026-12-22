@@ -1,9 +1,14 @@
 {
  "date": "2026-12-21",
  "season": "winter",
- "time": "night",
+ "time": "day",
  "status": "12 QUIET DAYS IN A ROW",
  "species": [
+  {
+   "name": "Common darter",
+   "latin": "Sympetrum striolatum",
+   "count": 1
+  },
   {
    "name": "Iberian ribbed newt",
    "latin": "Pleurodeles waltl",
