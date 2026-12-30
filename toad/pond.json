@@ -1,9 +1,14 @@
 {
  "date": "2026-12-29",
  "season": "winter",
- "time": "night",
+ "time": "day",
  "status": "6 QUIET DAYS IN A ROW",
  "species": [
+  {
+   "name": "Common darter",
+   "latin": "Sympetrum striolatum",
+   "count": 1
+  },
   {
    "name": "Great diving beetle",
    "latin": "Dytiscus circumflexus",
