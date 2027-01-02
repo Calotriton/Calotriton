@@ -1,8 +1,8 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "season": "winter",
  "time": "night",
- "status": "8 QUIET DAYS IN A ROW",
+ "status": "9 QUIET DAYS IN A ROW",
  "species": [
   {
    "name": "Backswimmer",
@@ -10,33 +10,18 @@
    "count": 1
   },
   {
-   "name": "Lesser water boatman",
-   "latin": "Sigara lateralis",
-   "count": 2
-  },
-  {
    "name": "Iberian ribbed newt",
    "latin": "Pleurodeles waltl",
    "count": 1
   },
   {
-   "name": "Marbled newt",
-   "latin": "Triturus marmoratus",
-   "count": 1
-  },
-  {
-   "name": "Damselfly nymph",
-   "latin": "Ischnura graellsii",
+   "name": "Great ramshorn snail",
+   "latin": "Planorbarius corneus",
    "count": 1
   },
   {
    "name": "Caddisfly larva",
    "latin": "Limnephilidae",
-   "count": 1
-  },
-  {
-   "name": "Great ramshorn snail",
-   "latin": "Planorbarius corneus",
    "count": 1
   }
  ]
